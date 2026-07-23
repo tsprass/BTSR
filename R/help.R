@@ -41,10 +41,11 @@ BTSR.models <- function(do.plot = interactive()) {
 #' @template param_models
 #'
 #' @seealso [BTSR.models], [BTSR.model.defaults], [get.defaults]
-#'
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.model <- function(model = NULL){
+  help("arguments.model")
+}
+
 
 #' @title
 #' Shared documentation for the time series
@@ -56,9 +57,12 @@ NULL
 #' observed/simulated time series and its conditional distribution.
 #'
 #' @template param_series
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.series <- function(n = NULL, nnew = NULL, burn = NULL, ut = NULL,
+                             y.start = NULL, rho = NULL, y.lower = NULL,
+                             y.upper = NULL, vt.start = NULL, e2.start = NULL){
+  help("arguments.series")
+}
 
 #' @title
 #' Shared documentation for regressors
@@ -69,9 +73,11 @@ NULL
 #' This is the common documentation for arguments related to the regressors.
 #'
 #' @template param_regressors
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.regressors <- function(xreg = NULL, xnew = NULL, xreg.start = NULL,
+                                 xregar = NULL){
+  help("arguments.regressors")
+}
 
 #' @title
 #' Shared documentation for models order
@@ -83,10 +89,10 @@ NULL
 #' polynomials and truncation points for infinite sums, presented in BTSR models.
 #'
 #' @template param_order
-#' @docType data
-NULL
-#> NULL
-#>
+#' @export
+arguments.order <- function(inf = NULL, p = NULL, q = NULL, d = NULL, tempered = NULL){
+  help("arguments.order")
+}
 
 #' @title
 #' Shared documentation for coefficients
@@ -98,9 +104,12 @@ NULL
 #' BTSR models.
 #'
 #' @template param_coefficients
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.coefs <- function(ignore.start = NULL, start = NULL, coefs = NULL,
+                            lags = NULL, fixed.lags = NULL, fixed.values = NULL,
+                            lower = NULL, upper = NULL){
+  help("arguments.coefs")
+}
 
 #' @title
 #' Available map functions in BTSR package
@@ -112,9 +121,10 @@ NULL
 #' models and the map functions implemented in the BTSR package.
 #'
 #' @template param_map
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.map <- function(map = NULL){
+  help("arguments.map")
+}
 
 #' @title
 #' Shared documentation for link functions
@@ -126,9 +136,11 @@ NULL
 #' models.
 #'
 #' @template param_link
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.link <- function(error.scale = NULL, linkg = NULL, linkh = NULL,
+                           configs.linkg = NULL, configs.linkh = NULL){
+  help("arguments.link")
+}
 
 #' @title
 #' Shared documentation for log-likelihood
@@ -140,9 +152,11 @@ NULL
 #' functions, score vector and information matrix for BTSR models.
 #'
 #' @template param_loglik
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.loglik <- function(m = NULL, llk = NULL, sco = NULL,
+                             info = NULL, extra = NULL){
+  help("arguments.loglik")
+}
 
 #' @title
 #' Shared documentation for configuration related parameteres
@@ -154,6 +168,8 @@ NULL
 #' for fitting models and printing reports.
 #'
 #' @template param_configs
-#' @docType data
-NULL
-#> NULL
+#' @export
+arguments.configs <- function(control = NULL, report = NULL, complete = NULL,
+                              debug = NULL,...){
+  help("arguments.configs")
+}

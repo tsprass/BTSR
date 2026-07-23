@@ -1,6 +1,7 @@
 ### 1.1.0 (July-2026)
   -  Added the ARTFIMA class
   -  Fixed a bug related to setting fixed lags for the `beta` parameter
+  -  Fixed the warning about Rd files without \usage
 
 ### 1.0.2 (February-2026)
 * Minor Revision

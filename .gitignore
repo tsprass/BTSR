@@ -1,0 +1,43 @@
+# auxiliar folders
+temporario
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user/
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# Fortran files
+src/*.o
+src/*.so
+src/*.dll
+src/*.mod
+*/*~*
+.Rproj.user
+inst/doc
+/doc/
+/Meta/
+.Rdata
+.httr-oauth
+.DS_Store
+.quarto

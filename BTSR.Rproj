@@ -1,0 +1,23 @@
+Version: 1.0
+ProjectId: b60778b3-fa74-4601-8063-f62b8a0cce8c
+
+RestoreWorkspace: No
+SaveWorkspace: No
+AlwaysSaveHistory: No
+
+EnableCodeIndexing: Yes
+UseSpacesForTab: Yes
+NumSpacesForTab: 2
+Encoding: UTF-8
+
+RnwWeave: knitr
+LaTeX: pdfLaTeX
+
+AutoAppendNewline: Yes
+StripTrailingWhitespace: Yes
+
+BuildType: Package
+PackageUseDevtools: Yes
+PackageInstallArgs: --no-multiarch --with-keep.source
+PackageCheckArgs: --as-cran --use-valgrind --leak-check=full --track-origins=yes
+PackageRoxygenize: rd,collate,namespace,vignette

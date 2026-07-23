@@ -1,0 +1,11 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^\temporario$
+^\examples$
+^\R_old$
+^\src_old$
+^man-roxygen$
+^doc$
+^Meta$
+^\.positai$
+^\.claude$

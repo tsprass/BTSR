@@ -42,7 +42,9 @@ BTSR.models <- function(do.plot = interactive()) {
 #'
 #' @seealso [BTSR.models], [BTSR.model.defaults], [get.defaults]
 #' @export
+#' @importFrom utils help
 arguments.model <- function(model = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.model")
 }
 
@@ -58,9 +60,11 @@ arguments.model <- function(model = NULL){
 #'
 #' @template param_series
 #' @export
-arguments.series <- function(n = NULL, nnew = NULL, burn = NULL, ut = NULL,
+#' @importFrom utils help
+arguments.series <- function(n = NULL, nnew = NULL, burn = NULL, yt = NULL,
                              y.start = NULL, rho = NULL, y.lower = NULL,
                              y.upper = NULL, vt.start = NULL, e2.start = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.series")
 }
 
@@ -74,8 +78,9 @@ arguments.series <- function(n = NULL, nnew = NULL, burn = NULL, ut = NULL,
 #'
 #' @template param_regressors
 #' @export
-arguments.regressors <- function(xreg = NULL, xnew = NULL, xreg.start = NULL,
-                                 xregar = NULL){
+#' @importFrom utils help
+arguments.regressors <- function(xreg = NULL, xnew = NULL, xreg.start = NULL, xregar = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.regressors")
 }
 
@@ -90,7 +95,9 @@ arguments.regressors <- function(xreg = NULL, xnew = NULL, xreg.start = NULL,
 #'
 #' @template param_order
 #' @export
+#' @importFrom utils help
 arguments.order <- function(inf = NULL, p = NULL, q = NULL, d = NULL, tempered = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.order")
 }
 
@@ -105,9 +112,11 @@ arguments.order <- function(inf = NULL, p = NULL, q = NULL, d = NULL, tempered =
 #'
 #' @template param_coefficients
 #' @export
+#' @importFrom utils help
 arguments.coefs <- function(ignore.start = NULL, start = NULL, coefs = NULL,
                             lags = NULL, fixed.lags = NULL, fixed.values = NULL,
                             lower = NULL, upper = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.coefs")
 }
 
@@ -122,7 +131,9 @@ arguments.coefs <- function(ignore.start = NULL, start = NULL, coefs = NULL,
 #'
 #' @template param_map
 #' @export
+#' @importFrom utils help
 arguments.map <- function(map = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.map")
 }
 
@@ -137,8 +148,10 @@ arguments.map <- function(map = NULL){
 #'
 #' @template param_link
 #' @export
+#' @importFrom utils help
 arguments.link <- function(error.scale = NULL, linkg = NULL, linkh = NULL,
                            configs.linkg = NULL, configs.linkh = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.link")
 }
 
@@ -153,8 +166,9 @@ arguments.link <- function(error.scale = NULL, linkg = NULL, linkh = NULL,
 #'
 #' @template param_loglik
 #' @export
-arguments.loglik <- function(m = NULL, llk = NULL, sco = NULL,
-                             info = NULL, extra = NULL){
+#' @importFrom utils help
+arguments.loglik <- function(m = NULL, llk = NULL, sco = NULL, info = NULL, extra = NULL){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.loglik")
 }
 
@@ -169,7 +183,8 @@ arguments.loglik <- function(m = NULL, llk = NULL, sco = NULL,
 #'
 #' @template param_configs
 #' @export
-arguments.configs <- function(control = NULL, report = NULL, complete = NULL,
-                              debug = NULL,...){
+#' @importFrom utils help
+arguments.configs <- function(control = NULL, report = NULL, complete = NULL, debug = NULL,...){
+  .warning.with.message("Dummy function. For documentation purposes only")
   help("arguments.configs")
 }

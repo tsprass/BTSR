@@ -4,7 +4,7 @@
 \alias{arguments.series}
 \title{Shared documentation for the time series}
 \usage{
-arguments.series(n = NULL, nnew = NULL, burn = NULL, ut = NULL,
+arguments.series(n = NULL, nnew = NULL, burn = NULL, yt = NULL,
   y.start = NULL, rho = NULL, y.lower = NULL, y.upper = NULL,
   vt.start = NULL, e2.start = NULL)
 }
@@ -18,6 +18,9 @@ arguments.series(n = NULL, nnew = NULL, burn = NULL, ut = NULL,
 \item{burn}{the length of the \sQuote{burn-in} period (simulation only).
 Default is \code{burn = 0}. The first \code{burn} values of the time series are
 discarded.}
+
+\item{yt}{numeric vector with the observed time series (extract and fit
+only). Missing values (NA's) are not allowed.}
 
 \item{y.start}{optional; an initial value for \eqn{Y_t} (to initialize
 recursions when \eqn{t < 1}). Default is \code{y.start = NULL}, in which case,
@@ -46,9 +49,6 @@ initialize recursions when \eqn{t < 1}). Default is \code{e2.start = NULL}, in
 which case, the recursion assumes that \eqn{e_{1t} = g_{23}^{-1}(0)}, for
 \eqn{t < 1}. Only relevant if \eqn{\nu} is time-varying and \eqn{q_2 > 0}
 or \eqn{d_2 > 0}.}
-
-\item{yt}{numeric vector with the observed time series (extract and fit
-only). Missing values (NA's) are not allowed.}
 }
 \description{
 This is the common documentation for arguments related to the

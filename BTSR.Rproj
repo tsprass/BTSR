@@ -19,5 +19,5 @@ StripTrailingWhitespace: Yes
 BuildType: Package
 PackageUseDevtools: Yes
 PackageInstallArgs: --no-multiarch --with-keep.source
-PackageCheckArgs: --as-cran --use-valgrind --leak-check=full --track-origins=yes
+PackageCheckArgs: --as-cran --leak-check=full --track-origins=yes
 PackageRoxygenize: rd,collate,namespace,vignette

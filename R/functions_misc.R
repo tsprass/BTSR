@@ -14,7 +14,7 @@
 #'
 #' @return An object of class `"link-btsr"`, a list with components
 #'  \item{linkfun}{Link function `function(mu)` \eqn{g(\mu)}}
-#'  \item{linkinv}{Inverse link function `function(eta)` \eqn{g^{-1}(eta)}}
+#'  \item{linkinv}{Inverse link function `function(eta)` \eqn{g^{-1}(\eta)}}
 #'  \item{linkdif}{Derivative `function(mu)` \eqn{d\eta/d\mu}}
 #'  \item{mu.eta}{Derivative `function(eta)` \eqn{d\mu/d\eta}}
 #'  \item{name}{a name to be used for the link}

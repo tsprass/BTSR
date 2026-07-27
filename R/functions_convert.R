@@ -789,15 +789,30 @@
 #' @param npar An integer specifying the number of parameters.
 #' @param lower A numeric vector of lower bounds.
 #' @param upper A numeric vector of upper bounds.
+#' @param parname A character with the parameter name
 #'
 #' @return A list containing `nbd` (bound codes), `lower`, and `upper`.
 #' @keywords internal
 #' @noRd
-.convert.bounds.each <- function(npar, lower, upper) {
+.convert.bounds.each <- function(npar, lower, upper, parname) {
   out <- c()
 
-  if (is.null(lower)) lower <- rep(-Inf, npar)
-  if (is.null(upper)) upper <- rep(Inf, npar)
+  if (is.null(lower)) {
+    lower <- rep(-Inf, npar)
+  } else if (length(lower) != npar) {
+    .stop.with.message(
+      paste0("the length of `lower` does not match the size of",
+             "the coefficients vector `", parname, "`")
+      )
+  }
+  if (is.null(upper)) {
+    upper <- rep(Inf, npar)
+  } else if (length(upper) != npar) {
+    .stop.with.message(
+      paste0("the length of `upper` does not match the size of",
+             "the coefficients vector `", parname, "`")
+    )
+  }
 
   out$nbd <- rep(0L, npar)
   out$lower <- lower
@@ -862,7 +877,7 @@
     npar <- nfix.comp[key] - nfix[key]
     if (npar > 0) {
       cb <- .convert.bounds.each(
-        npar = npar, lower = lower[[key]], upper = upper[[key]]
+        npar = npar, lower = lower[[key]], upper = upper[[key]], parname = key
       )
       name <- key
       if (length(cb$lower) > 1) {

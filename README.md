@@ -1,7 +1,7 @@
 # BTSR: Bounded Time Series Regression
 
 [![CRAN status](https://www.r-pkg.org/badges/version/BTSR)](https://CRAN.R-project.org/package=BTSR)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.r-project.org/Licenses/GPL-3)
 
 ## Overview
 

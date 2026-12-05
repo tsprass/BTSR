@@ -44,22 +44,22 @@
 - Updated `inst/REFERENCES.bib` (published title for `pumi2026matsu` and
   BibTeX author separator for `pumi2026artfima`).
 
-# BTSR 1.1.0 (July-2026)
+# BTSR 1.1.0 (2026-07-24)
 
 - Added the ARTFIMA class.
 - Fixed a bug related to setting fixed lags for the `beta` parameter.
 - Fixed the warning about Rd files without `\usage`.
 
-# BTSR 1.0.2 (February-2026)
+# BTSR 1.0.2 (2026-02-03)
 
 - Fixed the expression of `Ed2llk_matsu` for Matsuoka distribution.
 
-# BTSR 1.0.1 (January-2026)
+# BTSR 1.0.1 (2026-01-22)
 
 - Fixed the signal of `Ed2llk_ul` for Unit-Lindley distribution.
 - Fixed a constant in `Ed2llk_uw` for Unit-Weibull distribution.
 
-# BTSR 1.0.0 (June-2025)
+# BTSR 1.0.0 (2025-06-18)
 
 ## Minor changes
 

@@ -40,6 +40,11 @@
 #' +--------------+--------+------------+---------+-----------+------------+---------+
 #' ```
 #'
+#' The `BARC` model is available through the generic functions [btsr.sim],
+#' [btsr.extract] and [btsr.fit] (e.g. `btsr.sim(model = "BARC", ...)`).
+#' `BARC.sim`, `BARC.extract` and `BARC.fit` remain available for backward
+#' compatibility (see [BARC.functions]).
+#'
 #' # Default values
 #'
 #' All models are special cases of the general `"*ARFIMAV"` structure. When a
@@ -299,7 +304,11 @@
 #' \strong{Chaotic models}
 #' \itemize{
 #'  \item BARC model \insertCite{pumi2021}{BTSR}: set `model = "BARC"` and
-#'  `error.scale = 1`.
+#'  `error.scale = 1`. Available through [btsr.sim], [btsr.extract] and
+#'  [btsr.fit] (e.g. `btsr.sim(model = "BARC", ...)`); see also
+#'  [BARC.functions] for the model arguments (`map`, `theta`, `u0`,
+#'  `linkh`, ...) and the Section [Link defaults][arguments.link] for the
+#'  default `linkg` used by BARC.
 #'  }
 #'
 #' @references \insertAllCited{}

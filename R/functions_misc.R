@@ -525,9 +525,8 @@ coefs.start <- function(
     map = .default.map.barc,
     lags = NULL, fixed.values = NULL, fixed.lags = NULL,
     linkg = "linear", configs.linkg = NULL) {
-  # set the flag for BARC models
-  # if TRUE, check BARC defaults
-  is.barc <- model == "BARC"
+  # set the flag for chaotic models
+  is.barc <- model %in% .current.models("chaotic")
   if (is.barc && is.null(map)) {
     map <- .default.map.barc
     .warning.with.message(paste0(
@@ -1325,9 +1324,9 @@ BTSR.model.defaults <- function(model) {
 #' @keywords internal
 #' @noRd
 .print.call <- function(model, p, q, d, tempered, nreg) {
-  if (model == "BARC") {
+  if (model %in% .current.models("chaotic")) {
     if (sum(nreg) > 0) {
-      model <- "BARCX"
+      model <- paste0(model, "X")
     }
     return(paste0(model, "(", p[1], ") model"))
   }

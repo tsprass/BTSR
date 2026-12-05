@@ -635,8 +635,12 @@
   out$coefs <- par
   out$coefsnames <- nm
 
-  # for BARC models remove (1) from the name of theta
-  if (model == "BARC") {
+  # for chaotic models remove (1) from the name of theta
+  # Guarded against an empty (NULL) part: `out$coefsnames` is NULL
+  # whenever this part has no free coefficients (e.g. when "nu" is
+  # fixed via `fixed.values`), avoiding turning `out$coefs` into a
+  # character vector downstream.
+  if (model %in% .current.models("chaotic") && !is.null(out$coefsnames)) {
     out$coefsnames[out$coefsnames == "theta(1)"] <- "theta"
     names(out$coefs) <- out$coefsnames
   }
@@ -679,7 +683,7 @@
   # Converting each part to FORTRAN format
   parts <- c()
   nparts <- length(.parts)
-  MODEL <- ifelse(model == "BARC", model, "arfima")
+  MODEL <- ifelse(model %in% .current.models("chaotic"), "BARC", "arfima")
   for (i in 1:nparts) {
     key <- .parts[i]
     parts[[key]] <- .convert.coefs.part(
@@ -922,7 +926,7 @@
     if (is.null(upper$part2$alpha)) upper$part2$alpha <- Inf
   }
 
-  if (model == "BARC") {
+  if (model %in% .current.models("chaotic")) {
     # fix the lower and upper values for u0 (if needed)
     lower$part1$u0 <- max(0, lower$part1$u0)
     upper$part1$u0 <- min(1, upper$part1$u0)
@@ -944,7 +948,7 @@
   #  setting the bounds
   out <- list()
   for (i in 1:length(.parts)) {
-   if(model != "BARC" && nfix[i, "lambda"] == 0){
+   if(!(model %in% .current.models("chaotic")) && nfix[i, "lambda"] == 0){
     lower[[.parts[i]]]$lambda <- max(0, lower[[.parts[i]]]$lambda)
    }
     temp <- .convert.bounds.part(

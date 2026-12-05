@@ -21,7 +21,7 @@
 #'   \theta\dfrac{(u - \theta)}{(1 - \theta)}I(u \ge \theta)}
 #'
 #'  \item `map = 3` (logistic map), \eqn{ 0 \le \theta \le 4},
-#'   \deqn{T(u) = \theta(1-\theta)}
+#'   \deqn{T(u) = \theta u(1-u)}
 #'
 #'  \item `map = 4` (Manneville-Pomeau map), \eqn{0 < \theta < 1}
 #'   \deqn{T(u) = (u + u^{1+\theta})(\text{mod } 1)}

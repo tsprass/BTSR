@@ -45,6 +45,8 @@ Or install the development version from GitHub:
 remotes::install_github("tsprass/BTSR")
 ```
 
+> **Note:** The development version on GitHub (`1.1.1.9000`) includes a bug fix for multi-step-ahead forecasting ($h \ge 2$) in chaotic (`BARC`) models with an autoregressive component ($p \ge 1$). This fix is not yet included in the CRAN release (`1.1.1`).
+
 ## Quick Example
 
 ```r

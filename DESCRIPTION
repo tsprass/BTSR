@@ -1,8 +1,8 @@
 Type: Package
 Package: BTSR
 Title: Bounded Time Series Regression
-Version: 1.1.1
-Date: 2026-12-05
+Version: 1.1.1.9000
+Date: 2026-12-06
 Authors@R: c(
     person(c("Taiane", "Schaedler"), "Prass", , "taianeprass@gmail.com", role = c("aut", "cre", "com"),
            comment = c(ORCID = "0000-0003-3136-909X")),

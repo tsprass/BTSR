@@ -1,3 +1,9 @@
+# BTSR 1.1.1.9000 (development version)
+
+## Bug fixes
+
+- Fixed a bug in `mu_forecast_chaotic()` (`src/05_chaotic.f90`) where multi-step-ahead forecasts ($h \ge 2$) for chaotic (`BARC`) models with an autoregressive component ($p \ge 1$) called `linkinv()` instead of `linkfun()` when updating $g_{12}(\hat\mu_t)$ in the AR recursion.
+
 # BTSR 1.1.1 (2026-12-05)
 
 ## Bug fixes

@@ -256,7 +256,7 @@ contains
        muhat(t) = linkinv(etahat(t), model%pt(1)%linkg(2))
        ! g12(y) to be used in the AR recursion
        if (model%pt(1)%linkg(3)%update) then
-          gy(model%n + t) = linkinv(muhat(t), model%pt(1)%linkg(3))
+          gy(model%n + t) = linkfun(muhat(t), model%pt(1)%linkg(3))
        else
           gy(model%n + t) = etahat(t)
        end if
